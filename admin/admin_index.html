@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AccessBank | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR (Same as Public, Admin links only) -->
+<header class="nav">
+    <div class="logo">
+        <i class="fa-solid fa-building-columns"></i> AccessBank
+    </div>
+
+    <nav class="nav-links">
+        <a href="admin_index.html">Dashboard</a>
+        <a href="admin_view_emp.html">Employees</a>
+        <a href="admin_view_user.html">Users</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="admin_profile.html" class="active">Profile</a>
+        <button class="btn-login">Logout</button>
+    </nav>
+</header>
+
+<!-- HERO (ADMIN) -->
+<section class="hero">
+    <div class="hero-left">
+        <span class="badge">Administrator Access</span>
+    <h1> WELCOME ADMIN</h1>
+        <h2 style="font-size: 1.7rem">
+            Bank Operations<br>
+            <span>Control & Monitoring Panel</span>
+        </h2>
+
+        <p>
+            Manage employees, customers, accounts and transactions
+            through a secure, centralized admin system.
+        </p>
+
+        <div class="trust">
+            <div><i class="fa-solid fa-shield-halved"></i> Secure Admin Access</div>
+            <div><i class="fa-solid fa-database"></i> Real-time Data</div>
+            <div><i class="fa-solid fa-user-shield"></i> Role Controlled</div>
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <div class="service-card">
+            <h3>Admin Capabilities</h3>
+            <ul>
+                <li><i class="fa-solid fa-check"></i> Employee Management</li>
+                <li><i class="fa-solid fa-check"></i> Customer & Account Control</li>
+                <li><i class="fa-solid fa-check"></i> Transaction Monitoring</li>
+                <li><i class="fa-solid fa-check"></i> Reports & Logs</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- ADMIN FUNCTIONALITIES -->
+<section class="benefits">
+    <h2>Administrative Functions</h2>
+    <p class="subtitle">
+        Core modules to operate and supervise banking activities.
+    </p>
+
+    <div class="benefit-grid">
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-users-gear"></i>
+            <h4>Employee Management</h4>
+            <p>Add, view, activate or deactivate bank employees.</p>
+            <button class="btn-primary" onclick="goTo('employee_list.html')">
+                Manage
+            </button>
+        </div>
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-user-group"></i>
+            <h4>Customer Management</h4>
+            <p>View and manage customer accounts and profiles.</p>
+            <button class="btn-primary" onclick="goTo('customer_list.html')">
+                View
+            </button>
+        </div>
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-building-columns"></i>
+            <h4>Account Types</h4>
+            <p>Create and manage savings, current and loan accounts.</p>
+            <button class="btn-primary" onclick="goTo('account_types.html')">
+                Configure
+            </button>
+        </div>
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-money-check-dollar"></i>
+            <h4>Transaction Monitoring</h4>
+            <p>Monitor deposits, withdrawals and transfers.</p>
+            <button class="btn-primary" onclick="goTo('transactions.html')">
+                Monitor
+            </button>
+        </div>
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-file-circle-check"></i>
+            <h4>Loan / Service Approval</h4>
+            <p>Approve or reject customer service requests.</p>
+            <button class="btn-primary" onclick="goTo('approvals.html')">
+                Review
+            </button>
+        </div>
+
+        <div class="benefit-box">
+            <i class="fa-solid fa-chart-line"></i>
+            <h4>Reports & Logs</h4>
+            <p>System reports, activity logs and audit trails.</p>
+            <button class="btn-primary" onclick="goTo('reports.html')">
+                Generate
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA (ADMIN STYLE, SAME CSS) -->
+<section class="cta">
+    <div class="cta-box">
+        <h2>Secure & Centralized Banking Control</h2>
+        <p>
+            AccessBank admin portal ensures transparency,
+            security and operational efficiency.
+        </p>
+    </div>
+</section>
+
+<!-- FOOTER (SAME AS PUBLIC) -->
+<footer class="footer">
+    <div class="footer-bottom">
+        <p>© 2026 AccessBank Ltd. All Rights Reserved.</p>
+        <p>Administrator Console | Secure Access</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register | AccessBank NetBanking</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="login-bg">
+
+<!-- HEADER -->
+<header class="nav">
+    <div class="logo">
+        <i class="fa-solid fa-building-columns"></i> AccessBank
+    </div>
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="reg.html">SignUp</a>
+        <button class="btn-login" onclick="goTo('login.html')">Login</button>
+    </nav>
+</header>
+    <!-- <span class="secure-text">
+        <i class="fa-solid fa-shield-halved"></i> Secure Registration
+    </span> -->
+</header>
+
+<!-- REGISTRATION CONTAINER -->
+<section class="login-container">
+
+    <!-- LEFT INFO -->
+    <div class="login-info">
+        <h2>Register for AccessBank NetBanking</h2>
+        <p>
+            Activate your digital banking access to manage accounts,
+            transfer funds, and track transactions securely.
+        </p>
+
+        <ul>
+            <li><i class="fa-solid fa-check"></i> Simple One-Time Registration</li>
+            <li><i class="fa-solid fa-check"></i> Multi-Layer Security</li>
+            <li><i class="fa-solid fa-check"></i> Instant Digital Access</li>
+        </ul>
+    </div>
+
+    <!-- SIGNUP CARD -->
+    <div class="login-card-pro">
+        <h3>NetBanking Registration</h3>
+
+        <input type="text" placeholder="Customer ID / Account Number">
+        <input type="text" placeholder="Registered Mobile Number">
+        <input type="email" placeholder="Email Address">
+        <input type="password" placeholder="Create Password">
+        <input type="password" placeholder="Confirm Password">
+
+        <button class="btn-primary">Register Securely</button>
+
+        <div class="divider">
+            <span>Already Registered?</span>
+        </div>
+
+        <button class="btn-secondary" onclick="goTo('login.html')">
+            Login to NetBanking
+        </button>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="login-footer">
+    © 2026 AccessBank Ltd. | Secure Registration | RBI Compliant
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

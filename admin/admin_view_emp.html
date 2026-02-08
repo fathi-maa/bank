@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin | Employee Management</title>
+
+    <!-- Admin CSS -->
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+    <div class="logo">
+        <i class="fa-solid fa-building-columns"></i> AccessBank Admin
+    </div>
+
+    <nav class="nav-links">
+        <a href="admin_index.html">Dashboard</a>
+        <a href="admin_view_emp.html">Employees</a>
+        <a href="admin_view_user.html">Users</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="admin_profile.html" class="active">Profile</a>
+        <button class="btn-login">Logout</button>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero hero-small">
+    <div class="hero-left">
+        <h1>Employee Management</h1>
+        <p>
+            View, manage and monitor all bank employees across branches.
+        </p>
+    </div>
+</section>
+
+<!-- EMPLOYEE TABLE -->
+<section class="table-section">
+
+    <div class="table-header">
+        <h2>Employee List</h2>
+        <button class="btn-primary">
+            <i class="fa-solid fa-user-plus"></i> Add Employee
+        </button>
+    </div>
+
+    <table class="data-table">
+        <thead>
+        <tr>
+            <th>Employee ID</th>
+            <th>Full Name</th>
+            <th>Designation</th>
+            <th>Branch</th>
+            <th>Mobile</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>EMP1021</td>
+            <td>Anil Kumar</td>
+            <td>Cashier</td>
+            <td>Kochi Main</td>
+            <td>9876543210</td>
+            <td><span class="status active">Active</span></td>
+            <td class="actions">
+                <button class="btn-sm edit"><i class="fa-solid fa-pen"></i></button>
+                <button class="btn-sm deactivate">
+                    <i class="fa-solid fa-user-slash"></i>
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>EMP1022</td>
+            <td>Priya Nair</td>
+            <td>Account Officer</td>
+            <td>Trivandrum</td>
+            <td>9123456789</td>
+            <td><span class="status inactive">Inactive</span></td>
+            <td class="actions">
+                <button class="btn-sm edit"><i class="fa-solid fa-pen"></i></button>
+                <button class="btn-sm activate">
+                    <i class="fa-solid fa-user-check"></i>
+                </button>
+            </td>
+        </tr>
+
+        </tbody>
+    </table>
+
+</section>
+
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin | Customer Management</title>
+
+    <!-- Admin CSS -->
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="nav">
+    <div class="logo">
+        <i class="fa-solid fa-building-columns"></i> AccessBank Admin
+    </div>
+
+    <nav class="nav-links">
+        <a href="admin_index.html">Dashboard</a>
+        <a href="admin_view_user.html" class="active">Customers</a>
+        <a href="admin_view_emp.html">Employees</a>
+        <a href="admin_profile.html">Profile</a>
+        <button class="btn-login">Logout</button>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero hero-small">
+    <div class="hero-left">
+        <h1>Customer Management</h1>
+        <p>
+            View and manage registered customers and their banking status.
+        </p>
+    </div>
+</section>
+
+<!-- USER TABLE -->
+<section class="table-section">
+
+    <div class="table-header">
+        <h2>Registered Customers</h2>
+    </div>
+
+    <table class="data-table">
+        <thead>
+        <tr>
+            <th>Customer ID</th>
+            <th>Full Name</th>
+            <th>Account Type</th>
+            <th>Account No</th>
+            <th>Mobile</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <tr>
+            <td>CUST5012</td>
+            <td>Rahul Sharma</td>
+            <td>Savings</td>
+            <td>102345678912</td>
+            <td>9876501234</td>
+            <td><span class="status active">Active</span></td>
+            <td class="actions">
+                <button class="btn-sm edit" title="Edit User">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+                <button class="btn-sm deactivate" title="Deactivate User">
+                    <i class="fa-solid fa-user-slash"></i>
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>CUST5013</td>
+            <td>Meera Nair</td>
+            <td>Current</td>
+            <td>102345679845</td>
+            <td>9123409876</td>
+            <td><span class="status inactive">Inactive</span></td>
+            <td class="actions">
+                <button class="btn-sm edit" title="Edit User">
+                    <i class="fa-solid fa-pen"></i>
+                </button>
+                <button class="btn-sm activate" title="Activate User">
+                    <i class="fa-solid fa-user-check"></i>
+                </button>
+            </td>
+        </tr>
+
+        </tbody>
+    </table>
+
+</section>
+
+</body>
+</html>

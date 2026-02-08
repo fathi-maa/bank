@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AccessBank | Admin Profile</title>
+
+    <!-- ADMIN CSS (unchanged) -->
+    <link rel="stylesheet" href="admin.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR (unchanged) -->
+<header class="nav">
+    <div class="logo">
+        <i class="fa-solid fa-building-columns"></i> AccessBank
+    </div>
+
+    <nav class="nav-links">
+        <a href="admin_dashboard.html">Dashboard</a>
+        <a href="admin_view_emp.html">Employees</a>
+        <a href="admin_view_user.html">Users</a>
+        <a href="transactions.html">Transactions</a>
+        <a href="admin_profile.html" class="active">Profile</a>
+        <button class="btn-login">Logout</button>
+    </nav>
+</header>
+
+<!-- HERO SECTION (NOT CHANGED) -->
+<section class="hero">
+    <div class="hero-left">
+        <span class="badge">Admin Profile</span>
+
+        <h1>
+            Manage Your<br>
+            <span>Personal Information</span>
+        </h1>
+
+        <p>
+            Update your personal details and contact information.
+            This information is used for secure administrative access.
+        </p>
+    </div>
+
+    <!-- RIGHT SIDE BOX (LIKE REGISTRATION PAGE) -->
+    <div class="hero-right">
+        <div class="service-card">
+            <h3>Edit Personal Details</h3>
+
+            <table class="profile-table">
+
+    <tr>
+        <th colspan="2">Personal Details</th>
+    </tr>
+    <tr>
+        <td>Full Name</td>
+        <td><input type="text" value="Ramesh Kumar"></td>
+    </tr>
+    <tr>
+        <td>Gender</td>
+        <td>
+            <select>
+                <option selected>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+        </td>
+    </tr>
+    <tr>
+        <td>Date of Birth</td>
+        <td><input type="date"></td>
+    </tr>
+    <tr>
+        <td>Profile Photo</td>
+        <td><input type="file"></td>
+    </tr>
+
+    <tr>
+        <th colspan="2">Contact Information</th>
+    </tr>
+    <tr>
+        <td>Email Address</td>
+        <td><input type="email" value="manager@accessbank.com"></td>
+    </tr>
+    <tr>
+        <td>Mobile Number</td>
+        <td><input type="text" value="+91 9876543210"></td>
+    </tr>
+    <tr>
+        <td>Address</td>
+        <td><textarea rows="3">AccessBank Head Office, India</textarea></td>
+    </tr>
+
+    <tr>
+        <th colspan="2">Official Bank Details</th>
+    </tr>
+    <tr>
+        <td>Employee ID</td>
+        <td><input type="text" value="ADM1023" disabled></td>
+    </tr>
+    <tr>
+        <td>Designation</td>
+        <td><input type="text" value="Bank Manager" disabled></td>
+    </tr>
+    <tr>
+        <td>Branch Name</td>
+        <td><input type="text" value="AccessBank – Kochi Main Branch"></td>
+    </tr>
+    <tr>
+        <td>Branch Code</td>
+        <td><input type="text" value="ABK001" disabled></td>
+    </tr>
+    <tr>
+        <td>Date of Joining</td>
+        <td><input type="date" disabled></td>
+    </tr>
+
+    <tr>
+        <th colspan="2">System Access</th>
+    </tr>
+    <tr>
+        <td>Username</td>
+        <td><input type="text" value="admin_access" disabled></td>
+    </tr>
+    <tr>
+        <td>Account Status</td>
+        <td><input type="text" value="Active" disabled></td>
+    </tr>
+    <tr>
+        <td>Last Login</td>
+        <td><input type="text" value="08 Feb 2026, 10:15 AM" disabled></td>
+    </tr>
+
+</table>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER (unchanged style) -->
+<footer class="footer">
+    © 2026 AccessBank Ltd | Admin Profile
+</footer>
+
+</body>
+</html>
