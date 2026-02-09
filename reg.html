@@ -20,21 +20,17 @@
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="services.html">Services</a>
-        <a href="contact.html" class="active">Contact</a>
-        <a href="reg.html">SignUp</a>
+        <a href="contact.html">Contact</a>
+        <a href="reg.html" class="active">SignUp</a>
         <button class="btn-login" onclick="goTo('login.html')">Login</button>
     </nav>
 </header>
-    <!-- <span class="secure-text">
-        <i class="fa-solid fa-shield-halved"></i> Secure Registration
-    </span> -->
-</header>
-
+ 
 <!-- REGISTRATION CONTAINER -->
 <section class="login-container">
 
     <!-- LEFT INFO -->
-    <div class="login-info">
+    <!-- <div class="login-info">
         <h2>Register for AccessBank NetBanking</h2>
         <p>
             Activate your digital banking access to manage accounts,
@@ -42,23 +38,115 @@
         </p>
 
         <ul>
-            <li><i class="fa-solid fa-check"></i> Simple One-Time Registration</li>
-            <li><i class="fa-solid fa-check"></i> Multi-Layer Security</li>
-            <li><i class="fa-solid fa-check"></i> Instant Digital Access</li>
+            <li><i class="fa-solid fa-check"></i> Secure Auto-Generated IDs</li>
+            <li><i class="fa-solid fa-check"></i> Bank-Grade Security</li>
+            <li><i class="fa-solid fa-check"></i> Instant Account Access</li>
         </ul>
-    </div>
+    </div> -->
 
     <!-- SIGNUP CARD -->
     <div class="login-card-pro">
         <h3>NetBanking Registration</h3>
 
-        <input type="text" placeholder="Customer ID / Account Number">
-        <input type="text" placeholder="Registered Mobile Number">
-        <input type="email" placeholder="Email Address">
-        <input type="password" placeholder="Create Password">
-        <input type="password" placeholder="Confirm Password">
+        <!-- AUTO GENERATED -->
+    <form onsubmit="return validateForm()">
 
-        <button class="btn-primary">Register Securely</button>
+
+    <table class="reg-table">
+
+        <tr>
+            <th>SSN ID</th>
+            <td>
+                <input type="text" id="ssnId" class="form-control" readonly>
+            </td>
+        </tr>
+
+        <tr>
+            <th>Account Number</th>
+            <td>
+                <input type="text" id="accountNumber" class="form-control" readonly>
+            </td>
+        </tr>
+
+        <tr>
+            <th>First Name</th>
+            <td>
+                <input type="text" name="fname" required class="form-control">
+            </td>
+        </tr>
+
+        <tr>
+            <th>Last Name</th>
+            <td>
+                <input type="text" name="lname" required class="form-control">
+            </td>
+        </tr>
+
+        <tr>
+            <th>Date of Birth</th>
+            <td>
+                <input type="date" name="dob" id="dob" required class="form-control">
+            </td>
+        </tr>
+
+        <tr>
+            <th>Email Address</th>
+            <td>
+                <input type="email" name="email" id="email" required class="form-control">
+
+            </td>
+        </tr>
+
+        <tr>
+            <th>Mobile Number</th>
+            <td>
+                <input type="text" name="mobile" id="mobile" required class="form-control">
+
+            </td>
+        </tr>
+
+        <tr>
+            <th>Address</th>
+            <td>
+                <textarea rows="3" name="address" class="form-control"></textarea>
+            </td>
+        </tr>
+
+        <tr>
+    <th>Create Password</th>
+    <td>
+        <input type="password" name="password" id="password"
+               required class="form-control">
+
+        <!-- PASSWORD RULES -->
+        <div class="password-rules">
+            <p>Password must contain:</p>
+            <ul>
+                <li>Minimum 8 characters</li>
+                <li>At least one uppercase letter (A–Z)</li>
+                <li>At least one lowercase letter (a–z)</li>
+                <li>At least one number (0–9)</li>
+                <li>At least one special character (@$!%*?&)</li>
+            </ul>
+        </div>
+    </td>
+</tr>
+
+
+        <tr>
+            <th>Confirm Password</th>
+            <td>
+                <input type="password" name="confirmPassword" id="confirmPassword" required class="form-control">
+            </td>
+        </tr>
+
+    </table>
+
+    <button class="btn-primary" type="submit">Register Securely</button>
+
+</form>
+
+        
 
         <div class="divider">
             <span>Already Registered?</span>
@@ -75,6 +163,92 @@
 <footer class="login-footer">
     © 2026 AccessBank Ltd. | Secure Registration | RBI Compliant
 </footer>
+<script>
+function validateForm() {
+
+    /* DOB VALIDATION */
+    const dob = document.getElementById("dob").value;
+    const dobDate = new Date(dob);
+    const today = new Date();
+    const age = today.getFullYear() - dobDate.getFullYear();
+    const monthDiff = today.getMonth() - dobDate.getMonth();
+
+    if (!dob) {
+        alert("Please select your Date of Birth.");
+        return false;
+    }
+
+    if (dobDate > today || age < 18 || (age === 18 && monthDiff < 0)) {
+        alert("You must be at least 18 years old.");
+        return false;
+    }
+
+    /* EMAIL VALIDATION */
+    const email = document.getElementById("email").value;
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return false;
+    }
+
+    /* MOBILE NUMBER VALIDATION */
+    const mobile = document.getElementById("mobile").value;
+    const mobilePattern = /^[6-9]\d{9}$/;
+
+    if (!mobilePattern.test(mobile)) {
+        alert("Please enter a valid 10-digit mobile number.");
+        return false;
+    }
+
+    /* PASSWORD VALIDATION */
+    const password = document.getElementById("password").value;
+    const confirmPassword = document.getElementById("confirmPassword").value;
+
+    const passwordPattern =
+        /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+
+    if (!passwordPattern.test(password)) {
+        alert(
+            "Password must be at least 8 characters and include uppercase, lowercase, number, and special character."
+        );
+        return false;
+    }
+
+    /* CONFIRM PASSWORD CHECK */
+    if (password !== confirmPassword) {
+        alert("Passwords do not match.");
+        return false;
+    }
+
+    return true; // ✔ All validations passed
+    // ✅ IF ALL VALIDATIONS PASS
+    document.querySelector("form").style.display = "none";
+    document.getElementById("successMessage").style.display = "block";
+
+    // Optional redirect
+    setTimeout(() => {
+        window.location.href = "login.html";
+    }, 4000);
+
+    return false; // prevent actual submit (frontend demo)
+}
+</script>
+
+<!-- AUTO GENERATION SCRIPT -->
+<script>
+    window.onload = function () {
+
+        // Generate SSN ID
+        const ssn = "SSN-" + Math.floor(100000 + Math.random() * 900000);
+
+        // Generate 12-digit Account Number
+        const accNo = Math.floor(100000000000 + Math.random() * 900000000000);
+
+        document.getElementById("ssnId").value = ssn;
+        document.getElementById("accountNumber").value = accNo;
+    };
+</script>
 
 <script src="script.js"></script>
 </body>
